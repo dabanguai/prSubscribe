@@ -6,6 +6,9 @@ import router from './router'
 import App from './App.vue'
 import './styles/main.css'
 
+/**
+ * todo 推送
+ */
 const app = createApp(App)
 const pinia = createPinia()
 
